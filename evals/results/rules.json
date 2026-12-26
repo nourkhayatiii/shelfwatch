@@ -1,0 +1,201 @@
+{
+  "extractor": "rules",
+  "model": null,
+  "pages": 20,
+  "score": 0.8375,
+  "perfect_pages": 5,
+  "fields": {
+    "title": 1.0,
+    "brand": 0.9,
+    "price": 0.55,
+    "list_price": 0.95,
+    "currency": 0.9,
+    "in_stock": 0.8,
+    "rating": 0.8,
+    "review_count": 0.8
+  },
+  "wrong": [
+    {
+      "page": "sale-text.html",
+      "trap": "old price in words",
+      "field": "price",
+      "expected": 24.0,
+      "got": 32.0
+    },
+    {
+      "page": "sale-text.html",
+      "trap": "old price in words",
+      "field": "list_price",
+      "expected": 32.0,
+      "got": null
+    },
+    {
+      "page": "german-format.html",
+      "trap": "1.299,00 format",
+      "field": "brand",
+      "expected": "Nordfeld",
+      "got": null
+    },
+    {
+      "page": "german-format.html",
+      "trap": "1.299,00 format",
+      "field": "in_stock",
+      "expected": true,
+      "got": null
+    },
+    {
+      "page": "german-format.html",
+      "trap": "1.299,00 format",
+      "field": "rating",
+      "expected": 4.4,
+      "got": null
+    },
+    {
+      "page": "german-format.html",
+      "trap": "1.299,00 format",
+      "field": "review_count",
+      "expected": 57,
+      "got": null
+    },
+    {
+      "page": "french-format.html",
+      "trap": "1 049,90 format",
+      "field": "brand",
+      "expected": "Hearthly",
+      "got": null
+    },
+    {
+      "page": "french-format.html",
+      "trap": "1 049,90 format",
+      "field": "in_stock",
+      "expected": true,
+      "got": null
+    },
+    {
+      "page": "french-format.html",
+      "trap": "1 049,90 format",
+      "field": "rating",
+      "expected": 4.2,
+      "got": null
+    },
+    {
+      "page": "french-format.html",
+      "trap": "1 049,90 format",
+      "field": "review_count",
+      "expected": 1031,
+      "got": null
+    },
+    {
+      "page": "instalments.html",
+      "trap": "monthly price shown first",
+      "field": "price",
+      "expected": 129.0,
+      "got": 10.75
+    },
+    {
+      "page": "member-price.html",
+      "trap": "member price shown first",
+      "field": "price",
+      "expected": 110.0,
+      "got": 93.5
+    },
+    {
+      "page": "unit-price.html",
+      "trap": "price per kilo shown first",
+      "field": "price",
+      "expected": 13.5,
+      "got": 27.0
+    },
+    {
+      "page": "sponsored-first.html",
+      "trap": "sponsored product above",
+      "field": "price",
+      "expected": 29.0,
+      "got": 12.99
+    },
+    {
+      "page": "sponsored-first.html",
+      "trap": "sponsored product above",
+      "field": "rating",
+      "expected": 3.9,
+      "got": 4.9
+    },
+    {
+      "page": "sponsored-first.html",
+      "trap": "sponsored product above",
+      "field": "review_count",
+      "expected": 46,
+      "got": 9000
+    },
+    {
+      "page": "notify-me.html",
+      "trap": "stock only implied",
+      "field": "in_stock",
+      "expected": false,
+      "got": null
+    },
+    {
+      "page": "preorder.html",
+      "trap": "pre-order",
+      "field": "in_stock",
+      "expected": false,
+      "got": null
+    },
+    {
+      "page": "coupon.html",
+      "trap": "coupon price is larger on the page",
+      "field": "price",
+      "expected": 32.0,
+      "got": 27.2
+    },
+    {
+      "page": "rating-of-10.html",
+      "trap": "rating out of 10",
+      "field": "rating",
+      "expected": 4.3,
+      "got": null
+    },
+    {
+      "page": "rating-of-10.html",
+      "trap": "rating out of 10",
+      "field": "review_count",
+      "expected": 64,
+      "got": null
+    },
+    {
+      "page": "no-price.html",
+      "trap": "price is hidden",
+      "field": "price",
+      "expected": null,
+      "got": 50.0
+    },
+    {
+      "page": "no-price.html",
+      "trap": "price is hidden",
+      "field": "currency",
+      "expected": null,
+      "got": "USD"
+    },
+    {
+      "page": "free-shipping.html",
+      "trap": "shipping banner above",
+      "field": "price",
+      "expected": 18.5,
+      "got": 75.0
+    },
+    {
+      "page": "canadian.html",
+      "trap": "dollar that is not USD",
+      "field": "currency",
+      "expected": "CAD",
+      "got": "USD"
+    },
+    {
+      "page": "bundle.html",
+      "trap": "bundle price above",
+      "field": "price",
+      "expected": 129.0,
+      "got": 149.0
+    }
+  ]
+}

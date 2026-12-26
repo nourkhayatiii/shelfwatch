@@ -1,0 +1,5 @@
+[
+  {"name": "northmart", "kind": "html", "base_url": "http://127.0.0.1:8900/northmart", "currency": "USD"},
+  {"name": "bazario", "kind": "html", "base_url": "http://127.0.0.1:8900/bazario", "currency": "USD"},
+  {"name": "pinecart", "kind": "shopify", "base_url": "http://127.0.0.1:8900/pinecart", "currency": "USD"}
+]

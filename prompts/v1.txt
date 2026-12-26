@@ -1,0 +1,1 @@
+Extract the product information from the page.

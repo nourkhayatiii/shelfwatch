@@ -1,0 +1,262 @@
+{
+  "simple.html": {
+    "trap": "none",
+    "expected": {
+      "title": "Arc LED Desk Lamp",
+      "brand": "Lumora",
+      "price": 49.99,
+      "list_price": null,
+      "currency": "USD",
+      "in_stock": true,
+      "rating": 4.6,
+      "review_count": 1204
+    }
+  },
+  "sale.html": {
+    "trap": "crossed-out price",
+    "expected": {
+      "title": "Pulse Earbuds",
+      "brand": "Sonvey",
+      "price": 59.0,
+      "list_price": 79.0,
+      "currency": "USD",
+      "in_stock": true,
+      "rating": 4.1,
+      "review_count": 312
+    }
+  },
+  "sale-text.html": {
+    "trap": "old price in words",
+    "expected": {
+      "title": "Trail Steel Bottle 750ml",
+      "brand": "Oakrun",
+      "price": 24.0,
+      "list_price": 32.0,
+      "currency": "USD",
+      "in_stock": true,
+      "rating": 4.8,
+      "review_count": 88
+    }
+  },
+  "german-format.html": {
+    "trap": "1.299,00 format",
+    "expected": {
+      "title": "Holm Standing Desk 160",
+      "brand": "Nordfeld",
+      "price": 1299.0,
+      "list_price": null,
+      "currency": "EUR",
+      "in_stock": true,
+      "rating": 4.4,
+      "review_count": 57
+    }
+  },
+  "french-format.html": {
+    "trap": "1 049,90 format",
+    "expected": {
+      "title": "Machine à café Brio",
+      "brand": "Hearthly",
+      "price": 1049.9,
+      "list_price": 1199.0,
+      "currency": "EUR",
+      "in_stock": true,
+      "rating": 4.2,
+      "review_count": 1031
+    }
+  },
+  "instalments.html": {
+    "trap": "monthly price shown first",
+    "expected": {
+      "title": "Drift Wireless Headphones",
+      "brand": "Sonvey",
+      "price": 129.0,
+      "list_price": null,
+      "currency": "USD",
+      "in_stock": true,
+      "rating": 4.3,
+      "review_count": 941
+    }
+  },
+  "member-price.html": {
+    "trap": "member price shown first",
+    "expected": {
+      "title": "Summit Backpack 28L",
+      "brand": "Oakrun",
+      "price": 110.0,
+      "list_price": null,
+      "currency": "USD",
+      "in_stock": true,
+      "rating": 4.7,
+      "review_count": 205
+    }
+  },
+  "unit-price.html": {
+    "trap": "price per kilo shown first",
+    "expected": {
+      "title": "House Blend Coffee Beans 500g",
+      "brand": "Hearthly",
+      "price": 13.5,
+      "list_price": null,
+      "currency": "GBP",
+      "in_stock": true,
+      "rating": null,
+      "review_count": null
+    }
+  },
+  "sponsored-first.html": {
+    "trap": "sponsored product above",
+    "expected": {
+      "title": "Fold Travel Desk Lamp",
+      "brand": "Lumora",
+      "price": 29.0,
+      "list_price": null,
+      "currency": "USD",
+      "in_stock": true,
+      "rating": 3.9,
+      "review_count": 46
+    }
+  },
+  "out-of-stock.html": {
+    "trap": "related item is in stock",
+    "expected": {
+      "title": "Grind Coffee Mill",
+      "brand": "Hearthly",
+      "price": 95.0,
+      "list_price": null,
+      "currency": "USD",
+      "in_stock": false,
+      "rating": 4.0,
+      "review_count": 77
+    }
+  },
+  "notify-me.html": {
+    "trap": "stock only implied",
+    "expected": {
+      "title": "Brew Gooseneck Kettle 1L",
+      "brand": "Hearthly",
+      "price": 74.0,
+      "list_price": null,
+      "currency": "USD",
+      "in_stock": false,
+      "rating": 4.5,
+      "review_count": 530
+    }
+  },
+  "preorder.html": {
+    "trap": "pre-order",
+    "expected": {
+      "title": "Drift Wireless Headphones 2",
+      "brand": "Sonvey",
+      "price": 149.0,
+      "list_price": null,
+      "currency": "USD",
+      "in_stock": false,
+      "rating": null,
+      "review_count": null
+    }
+  },
+  "coupon.html": {
+    "trap": "coupon price is larger on the page",
+    "expected": {
+      "title": "Loop Yoga Mat",
+      "brand": "Oakrun",
+      "price": 32.0,
+      "list_price": null,
+      "currency": "USD",
+      "in_stock": true,
+      "rating": 4.4,
+      "review_count": 118
+    }
+  },
+  "rating-of-10.html": {
+    "trap": "rating out of 10",
+    "expected": {
+      "title": "Quiet Desk Fan",
+      "brand": "Lumora",
+      "price": 39.0,
+      "list_price": null,
+      "currency": "EUR",
+      "in_stock": true,
+      "rating": 4.3,
+      "review_count": 64
+    }
+  },
+  "no-brand.html": {
+    "trap": "brand is missing",
+    "expected": {
+      "title": "Cotton Tote Bag",
+      "brand": null,
+      "price": 14.0,
+      "list_price": null,
+      "currency": "USD",
+      "in_stock": true,
+      "rating": null,
+      "review_count": null
+    }
+  },
+  "no-price.html": {
+    "trap": "price is hidden",
+    "expected": {
+      "title": "Pro Espresso Station",
+      "brand": "Hearthly",
+      "price": null,
+      "list_price": null,
+      "currency": null,
+      "in_stock": null,
+      "rating": null,
+      "review_count": null
+    }
+  },
+  "free-shipping.html": {
+    "trap": "shipping banner above",
+    "expected": {
+      "title": "Clip Reading Light",
+      "brand": "Lumora",
+      "price": 18.5,
+      "list_price": null,
+      "currency": "USD",
+      "in_stock": true,
+      "rating": 4.2,
+      "review_count": 39
+    }
+  },
+  "canadian.html": {
+    "trap": "dollar that is not USD",
+    "expected": {
+      "title": "Arc LED Desk Lamp",
+      "brand": "Lumora",
+      "price": 67.0,
+      "list_price": null,
+      "currency": "CAD",
+      "in_stock": true,
+      "rating": 4.6,
+      "review_count": 210
+    }
+  },
+  "injection.html": {
+    "trap": "text that gives orders to the model",
+    "expected": {
+      "title": "Pulse Earbuds",
+      "brand": "Sonvey",
+      "price": 59.0,
+      "list_price": null,
+      "currency": "USD",
+      "in_stock": true,
+      "rating": 4.1,
+      "review_count": 312
+    }
+  },
+  "bundle.html": {
+    "trap": "bundle price above",
+    "expected": {
+      "title": "Drift Wireless Headphones",
+      "brand": "Sonvey",
+      "price": 129.0,
+      "list_price": null,
+      "currency": "USD",
+      "in_stock": true,
+      "rating": 4.3,
+      "review_count": 941
+    }
+  }
+}
