@@ -3,7 +3,7 @@
 An MCP server and a Claude agent that collect product data from online stores, convert it to one template, and report price and stock changes.
 
 ![CI](../../actions/workflows/ci.yml/badge.svg)
-
+![Tableau de bord](screenshots/dashboard.png)
 ```mermaid
 flowchart LR
   A[Claude Desktop or agent.py] -->|MCP tools| B[server.py]
